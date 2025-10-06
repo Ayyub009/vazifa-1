@@ -1,0 +1,50 @@
+h1{
+background-color: aqua ;
+text-align: center;
+border: 2px solid red;
+border-radius: 20px;
+}
+i{
+    color: red;
+}
+h4{
+    color: green;
+}
+h2{
+    color: green;
+    background-color: yellow;
+    text-align: center
+}
+input{
+    width: 80%;
+}
+button{
+    background-color: aqua;
+}
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    width: 100%;
+    color: white;
+}
+tr, th,td{
+    border: 2px solid black;
+}
+.xar{
+    text-align: center;
+}
+th{
+    background-color: green;
+
+}
+.blu{
+    background-color: black;
+    color: white;
+}
+.red{
+    background-color: red;
+}
+.nima{
+    background-color: blue;
+}
